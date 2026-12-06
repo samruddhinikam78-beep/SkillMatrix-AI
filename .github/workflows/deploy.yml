@@ -1,4 +1,4 @@
-name: Deploy SkillMatrix AI to GitHub Pages
+name: name: SkillMatrix AI Website Deployment
 
 on:
   push:
